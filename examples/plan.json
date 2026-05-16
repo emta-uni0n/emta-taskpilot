@@ -1,0 +1,9 @@
+{
+  "project": "portfolio-launch",
+  "version": "0.1.0",
+  "tasks": [
+    {"id": "scope", "title": "Define launch scope", "status": "done", "priority": 1, "tags": ["planning"], "depends_on": []},
+    {"id": "readme", "title": "Polish README", "status": "todo", "priority": 2, "tags": ["docs"], "depends_on": ["scope"]},
+    {"id": "tests", "title": "Add smoke tests", "status": "todo", "priority": 2, "tags": ["quality"], "depends_on": ["scope"]}
+  ]
+}
